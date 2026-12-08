@@ -1,6 +1,6 @@
 cask "bubblegum" do
-  version "0.7.0-alpha"
-  sha256 "eb166ca9d9d47443d3a322222225f8b933e8b6b0e55f1b8042281c29a59bcc3e"
+  version "0.8.0-alpha"
+  sha256 "1d2212849aa50df9276f0fb14b3572c108c53407a8912541d61f1aa43b8aeba5"
 
   url "https://github.com/Bubblegum-sh/bubblegum/releases/download/v#{version}/Bubblegum-#{version}.dmg"
   name "Bubblegum"
@@ -15,6 +15,8 @@ cask "bubblegum" do
     strategy :github_releases
   end
 
+  # Bubblegum updates itself (Sparkle, since 0.8.0-alpha); `brew upgrade` leaves it alone unless --greedy.
+  auto_updates true
   depends_on macos: :sonoma
 
   app "Bubblegum.app"
