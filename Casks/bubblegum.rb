@@ -1,6 +1,6 @@
 cask "bubblegum" do
-  version "0.8.0-alpha"
-  sha256 "1d2212849aa50df9276f0fb14b3572c108c53407a8912541d61f1aa43b8aeba5"
+  version "1.0.0"
+  sha256 "5fb6d5016b5d6231775334c17e9437c7e3816e3366f9173f4d69cf7af300f29f"
 
   url "https://github.com/Bubblegum-sh/bubblegum/releases/download/v#{version}/Bubblegum-#{version}.dmg"
   name "Bubblegum"
